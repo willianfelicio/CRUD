@@ -1,0 +1,161 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center; /* volta para center */
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(../Imagem/pexels-aju-bee-325140257-28593086.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.container{
+    position: absolute;
+    width: 420px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 2px solid white;
+    border-radius: 10px;
+    color: black;
+    padding: 30px 40px;
+   box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+   backdrop-filter: blur(5px);
+}
+
+.container h1{
+    font-size: center;
+    text-align: center;
+    color: rgb(180, 213, 226);
+    font-family: 'Playfair Display', serif; 
+}
+
+
+.btn{
+    background: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+.btn:hover{
+    background: darkblue;
+}   
+
+table{
+   width: 100%;
+   border-collapse: collapse;
+
+}
+
+th{
+    background: rgb(206, 7, 7);
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+
+}
+
+tr{
+    background: white;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin: 20px 0;
+}
+
+
+.input-box input {
+    width: 100%;
+    height: 50px;
+    box-sizing: border-box; /* 🔥 corrige estouro */
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    color: rgb(180, 213, 226);
+    padding: 0 20px;
+}
+
+
+.input-box textarea {
+    width: 100%;
+    height: 120px;
+    box-sizing: border-box; 
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+    color: rgb(180, 213, 226);
+    padding: 15px 20px;
+    resize: none;
+}
+
+
+.input-box input::placeholder,
+.input-box textarea::placeholder {
+    color: rgb(180, 213, 226);
+}
+
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(180, 213, 226);
+}
+
+
+.input-box textarea + i {
+    display: none;
+}
+
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: #00c3ff;
+    box-shadow: 0 0 8px rgba(0, 195, 255, 0.5);
+}
+
+.salvar{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(175, 53, 32) ;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: rgb(180, 213, 226);
+    font-weight: 600;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+
+.salvar:hover{
+    background-color: red;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.menu{
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   background: black;
+   color: white;
+   padding: 15px;
+   z-index: 99999;
+   display: block;
+   text-decoration: none; 
+}
